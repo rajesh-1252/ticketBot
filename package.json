@@ -1,0 +1,19 @@
+{
+  "name": "ticket-monitor",
+  "version": "1.0.0",
+  "description": "Ticket availability monitoring bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
